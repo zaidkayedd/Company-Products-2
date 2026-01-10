@@ -754,7 +754,7 @@ export default function Home() {
 
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
             <p>
-              © {new Date().getFullYear()} LuxeStore. All rights reserved.
+              © {new Date().getFullYear()} LuxeStore. Developed by Artl Studio, LLC.
             </p>
             <div className="flex items-center gap-4">
               <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-accent2">
